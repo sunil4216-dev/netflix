@@ -1,0 +1,68 @@
+.head1{
+    color: red;
+    position: relative;
+    font-size: 20px;
+    
+    left: 20px;
+    
+}
+.head2{
+    position: relative;
+    left: 500px;
+    top: 20px;
+;
+}
+.head3{
+    position: relative;
+    left: 280px;
+    top: 20px;
+}
+
+.parent{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.hero{
+    position: relative;
+    top: 200px;
+    right: 700px;
+    text-align: center;
+
+}
+
+
+.body1{
+
+     font-size: 30px;
+     width: 600px;
+     height: 100px;
+     
+}
+.fimal{
+    display: flex;
+    
+    justify-content: center;
+    
+    position: relative;
+    top: 250px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
